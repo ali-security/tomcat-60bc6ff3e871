@@ -981,7 +981,7 @@ public class WsSession implements Session {
 
 
     /**
-     * Returns the HTTP session ID associated with this WebSocket session.
+     * Returns the HTTP session ID associated with this WebSocket session at the time the WebSocket session was created.
      * @return the HTTP session ID, or null if not associated
      */
     public String getHttpSessionId() {
